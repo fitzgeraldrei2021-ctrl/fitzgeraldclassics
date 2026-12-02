@@ -23,7 +23,7 @@ export default function SiteFooter() {
       </div>
       <div className="mt-[28px] border border-gold/60 px-[20px] py-[18px] md:mt-[34px] md:px-[28px] md:py-[22px]">
         <p className="text-[18px] leading-[1.6] md:text-[20px]">
-          The Garage Letter — one email a month with the new guides, the parts that just landed, and what broke and what fixed it.
+          The Garage Letter — my weekly email from the shop. Join free and enter your car in Reader Ride of the Quarter: readers vote, and the winner gets a full profile feature and $250 in parts money.
         </p>
         <a
           href="https://buttondown.com/fitzgeraldclassics"

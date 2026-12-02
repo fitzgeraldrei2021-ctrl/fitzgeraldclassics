@@ -557,7 +557,7 @@ I think you’re going to love it.
 
 Hunting parts for your own project? Browse the [Vintage Parts](/vintage-hard-to-find-parts) page for hard-to-find pieces, and the [Garage](/fitzgerald-classics-garage) for the tools and supplies I recommend. Questions about your own build — try Ask Fitz, the chat in the corner of every page here. It answers from this site's own articles and guides first.
 
-The Garage Letter is my one email a month — the new guides, the parts that just landed, and what broke and what fixed it. [Join the Garage Letter](https://buttondown.com/fitzgeraldclassics) if you'd like to ride along.
+The Garage Letter is my weekly email from the shop — the new guides, the parts that just landed, and what broke and what fixed it. Join free and you can enter your car in Reader Ride of the Quarter: readers vote, and the winner gets a full profile feature here plus $250 in parts money. [Join the Garage Letter](https://buttondown.com/fitzgeraldclassics) if you'd like to ride along.
 
 ## About the Author
 

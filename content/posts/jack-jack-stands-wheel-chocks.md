@@ -97,7 +97,7 @@ The cars in my garage are American heritage, and they are also irreplaceable in 
 
 Hunting parts for your own project? The [Vintage Parts](/vintage-hard-to-find-parts) page is where my eBay listings live, the [Fitzgerald Classics Garage](/fitzgerald-classics-garage) is where the gear I use on my own cars lives, and [Ask Fitz](/ask-fitz) will answer a question in my voice if you get stuck.
 
-The Garage Letter is my one email a month — the new guides, the parts that just landed, and what broke and what fixed it. [Join the Garage Letter](https://buttondown.com/fitzgeraldclassics) if you'd like to ride along.
+The Garage Letter is my weekly email from the shop — the new guides, the parts that just landed, and what broke and what fixed it. Join free and you can enter your car in Reader Ride of the Quarter: readers vote, and the winner gets a full profile feature here plus $250 in parts money. [Join the Garage Letter](https://buttondown.com/fitzgeraldclassics) if you'd like to ride along.
 
 ## Coming Next
 

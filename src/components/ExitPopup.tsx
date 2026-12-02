@@ -113,19 +113,20 @@ export default function ExitPopup() {
           ✕
         </button>
         <p id="exit-popup-title" className="font-serif text-[26px] font-bold leading-tight text-cream">
-          Thanks for visiting!
+          Reader Ride of the Quarter is open
         </p>
         <p className="mt-4 text-[16px] leading-[1.55] text-cream">
-          I look forward to seeing you again. If you&apos;re interested in our newsletter — the Garage
-          Letter, one email a month from the shop with the new guides, the parts that just landed, and
-          what broke and what fixed it — click below and I&apos;ll get you signed up.
+          Every quarter, Garage Letter readers vote on a Reader Ride of the Quarter. The winner gets a
+          full profile feature right here on the site — and $250 in parts money. Entering is easy and
+          free: join the Garage Letter below, then reply to any issue with your car. I&apos;ll send you
+          my Winter Storage Checklist as a welcome gift, too.
         </p>
         <a
           href={SIGNUP_URL}
           className="mt-6 inline-block bg-gold px-6 py-3 font-serif text-[17px] font-bold text-ink"
           onClick={() => setVisible(false)}
         >
-          Join the Garage Letter
+          Join &amp; Enter Your Car
         </a>
         <div className="mt-7 border-t border-line pt-5">
           <p className="text-[15px] leading-[1.5] text-cream">

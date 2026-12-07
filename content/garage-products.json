@@ -572,5 +572,75 @@
     "description": "The 2-inch mate to the hose that saved our Vintage Air install. Flexible, cut-to-length duct hose for defroster and A/C vents — the size a lot of factory duct runs actually use.",
     "link": "https://www.amazon.com/dp/B000CO9BN6/?tag=fitzgeraldcla-20",
     "image": "https://m.media-amazon.com/images/I/81kDvCYLkVL.jpg"
+  },
+  {
+    "name": "Meguiar's M205 Mirror Glaze Ultra Finishing Polish, 32 oz (M20532)",
+    "category": "Detailing & Preservation",
+    "description": "The follow-up to M105 — a fine finishing polish that takes out the light swirls and haze after compounding and leaves a deep gloss behind. Works by hand or with a dual-action polisher, and a little goes a long way on old paint.",
+    "link": "https://www.amazon.com/dp/B001O7PNXC/?tag=fitzgeraldcla-20",
+    "image": "https://meguiars.com.uy/wp-content/uploads/2019/08/M20532-768x768.jpg"
+  },
+  {
+    "name": "DEWALT DCF900B 20V MAX XR 1/2-Inch High Torque Impact Wrench, Tool Only",
+    "category": "Mechanical Tools",
+    "description": "A half-inch cordless impact wrench with real muscle — 1,030 ft-lb fastening and 1,400 ft-lb breakaway, with four speeds and a hog-ring anvil. Tool only, so it assumes you already own 20V MAX batteries. The one to reach for when lug nuts and suspension bolts won't move.",
+    "link": "https://www.amazon.com/dp/B0B9T68W3B/?tag=fitzgeraldcla-20",
+    "image": "https://images.thdstatic.com/productImages/bcea86de-5eec-4e68-affb-a971efca6b2d/svn/dewalt-impact-wrenches-dcf900b-1d_600.jpg"
+  },
+  {
+    "name": "Astro Pneumatic Tool 1828 ONYX 3/8-Inch Nano Impact Wrench v2",
+    "category": "Mechanical Tools",
+    "description": "Less than four inches long and good for 500 ft-lb — a stubby little air impact that fits where a full-size gun can't, like behind a brake caliper or up against a frame rail. Needs a compressor, and it earns its keep on tight engine-bay work.",
+    "link": "https://www.amazon.com/dp/B016Q4Y5CM/?tag=fitzgeraldcla-20",
+    "image": "https://mrotools.de/products/astro/detail/1828.jpg"
+  },
+  {
+    "name": "Meguiar's G3500 DA Power System Tool",
+    "category": "Detailing & Preservation",
+    "description": "A dual-action polishing head that chucks into a drill you already own, so you can wax and polish without buying a dedicated machine. Good for a first pass at machine polishing — or for anyone who only details a car or two a year.",
+    "link": "https://www.amazon.com/dp/B009OBVRY4/?tag=fitzgeraldcla-20",
+    "image": "https://m.media-amazon.com/images/I/91sh0kcfZBL._AC_SL3840_.jpg"
+  },
+  {
+    "name": "KNIPEX Tools Pliers Wrench, Chrome (86 03 250), 10-Inch",
+    "category": "Mechanical Tools",
+    "description": "A pliers and a wrench in one tool — the jaws stay parallel, so they grip a hex fastener across the flats instead of chewing one corner. Smooth jaws won't mark chrome fittings, and the push-button adjustment makes it fast to set. The 10-inch size covers most of what you'll meet under a hood.",
+    "link": "https://www.amazon.com/dp/B000X4OG94/?tag=fitzgeraldcla-20",
+    "image": "https://ihlcanada.com/cdn/shop/products/32639_Knipex8603250SBA10in.PliersWrench_1.jpg?v=1635870834&width=1800"
+  },
+  {
+    "name": "Autel AutoLink AL519 OBD2 Scanner",
+    "category": "Electrical & Diagnostic",
+    "description": "A straightforward handheld code reader that covers all ten OBD-II test modes, reads live data, and checks emissions readiness with one button. No app, no subscription — plug it in and it tells you what's wrong. Handy on anything with an OBD-II port, which is most of what rolls into the shop.",
+    "link": "https://www.amazon.com/dp/B07PQH6HSQ/?tag=fitzgeraldcla-20",
+    "image": "https://images-na.ssl-images-amazon.com/images/I/71l9FenOwKL._SL1500_.jpg"
+  },
+  {
+    "name": "GEARWRENCH 9416 16-Piece Metric Ratcheting Combination Wrench Set with Tray",
+    "category": "Mechanical Tools",
+    "description": "Sixteen metric ratcheting combination wrenches, 8 to 24 mm, in a tray that keeps them in order. Open end on one side, ratcheting box end on the other — the set that lives on the bench because it covers nearly every bolt on a metric car.",
+    "link": "https://www.amazon.com/dp/B0002NYD1W/?tag=fitzgeraldcla-20",
+    "image": "https://drivenfastener.shop/assets/images/static/71l5bcrkp8l-5561f3771c81.jpg"
+  },
+  {
+    "name": "Milwaukee 2962-20 M18 FUEL 1/2-Inch Mid-Torque Impact Wrench with Friction Ring, Tool Only",
+    "category": "Mechanical Tools",
+    "description": "Milwaukee's mid-torque half-inch — 550 ft-lb fastening, 650 ft-lb nut-busting, in a body about six inches long. Big enough for wheels and suspension, small enough to actually fit in a wheel well. Tool only; bring your own M18 battery.",
+    "link": "https://www.amazon.com/dp/B08VN7CSTJ/?tag=fitzgeraldcla-20",
+    "image": "https://m.media-amazon.com/images/I/51gZLVF0xRL._AC_SL800_.jpg"
+  },
+  {
+    "name": "Astro Pneumatic Tool 78810 10-Piece Torque Limiting Extension Set",
+    "category": "Mechanical Tools",
+    "description": "Ten color-coded extension bars, 65 to 150 ft-lb, that flex and stop at their rated torque so you don't over-tighten lug nuts with an impact wrench. Use them between the gun and the socket, then finish with a torque wrench. Cheap insurance against warped rotors.",
+    "link": "https://www.amazon.com/dp/B007K92N7M/?tag=fitzgeraldcla-20",
+    "image": "https://cdn11.bigcommerce.com/s-f4083/images/stencil/960w/products/49160/181188/71iDfJICNFL._SL1500___53091.1711933639.jpg?c=2"
+  },
+  {
+    "name": "Chemical Guys BUF503 TORQX Random Orbital Polisher",
+    "category": "Detailing & Preservation",
+    "description": "A light dual-action polisher — 4.7 pounds, 8 mm orbit — that's gentle enough to learn on and strong enough for real swirl removal on old paint. The random orbit keeps it from burning through clear coat the way a rotary can. Pair it with the M105 and M205 above and you've got a full correction setup.",
+    "link": "https://www.amazon.com/dp/B01BKT63LY/?tag=fitzgeraldcla-20",
+    "image": "https://m.media-amazon.com/images/I/511ZsRnXUdL._AC_SX679_.jpg"
   }
 ]

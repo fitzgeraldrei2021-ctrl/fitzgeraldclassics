@@ -23,7 +23,13 @@ export async function getEbayListings(): Promise<{ listings: EbayListing[]; chec
     checkedAt,
     listings: listings.map((listing) => {
       const link = new URL(listing.link);
+      link.searchParams.set("mkcid", "1");
+      link.searchParams.set("mkrid", "711-53200-19255-0");
+      link.searchParams.set("siteid", "0");
       link.searchParams.set("campid", siteConfig.affiliates.ebayCampaignId);
+      link.searchParams.set("customid", "store");
+      link.searchParams.set("toolid", "10001");
+      link.searchParams.set("mkevt", "1");
       const savedImage = savedCatalog.listings.find((saved) => saved.id === listing.id && saved.sourceImage === listing.image);
       return { ...listing, image: savedImage?.image || listing.image, link: link.href };
     }),

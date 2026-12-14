@@ -1,6 +1,6 @@
 {
   "seller": "fitzgerald-classics",
-  "checkedAt": "2026-12-07T15:27:17Z",
+  "checkedAt": "2026-12-14T15:26:57Z",
   "listings": [
     {
       "id": "920004746795",
@@ -111,17 +111,6 @@
       "condition": "Pre-Owned",
       "acceptsOffers": true,
       "sourceImage": "https://i.ebayimg.com/images/g/wHkAAeSwpwZqb5d2/s-l500.jpg"
-    },
-    {
-      "id": "398189653234",
-      "name": "1963 1964 1965 1966 Center Armrest Cushion Corvette Silver Leather",
-      "link": "https://www.ebay.com/itm/398189653234",
-      "image": "/images/ebay/398189653234-5905d0cb8d.jpg",
-      "price": 34,
-      "priceLabel": "$34.00",
-      "condition": "Pre-Owned",
-      "acceptsOffers": false,
-      "sourceImage": "https://i.ebayimg.com/images/g/LegAAeSwPAZqXAD2/s-l500.jpg"
     },
     {
       "id": "398182621985",

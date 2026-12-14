@@ -712,5 +712,19 @@
     "description": "Shows RPM and advance at the same time, so you can set total timing without timing tape on the balancer. That matters on a classic you are actually tuning, not just idling in the driveway.",
     "link": "https://www.amazon.com/dp/B000EVYGV4/?tag=fitzgeraldgarage-20",
     "image": "https://media-www.canadiantire.ca/product/automotive/auto-maintenance/auto-shop-equipment-supplies/0252029/digital-advanced-timing-light-31b8f495-dd24-4cd0-bce2-c93e6d1025f8.png"
+  },
+  {
+    "name": "PerTronix 1181 Ignitor Electronic Ignition Conversion Kit",
+    "category": "Electrical & Diagnostic",
+    "description": "This is the exact kit I run on my '66 Corvette, and I love it. It bolts into the stock Delco distributor in place of the points and condenser — no dwell to set, no points to burn, and the distributor still looks factory from the outside. Fits 1957–74 GM V8s with a 12-volt negative-ground Delco distributor.",
+    "link": "https://www.amazon.com/dp/B000N2U5E6/?tag=fitzgeraldgarage-20",
+    "image": "https://m.media-amazon.com/images/I/618KqndQB5L._AC_SL500_.jpg"
+  },
+  {
+    "name": "PerTronix 1181LS Ignitor Lobe Sensor Electronic Ignition Conversion Kit",
+    "category": "Electrical & Diagnostic",
+    "description": "The lobe-sensor version of the Ignitor I run on the '66. Instead of a magnet ring under the rotor, it reads the lobes of the point cam, so there's no ring to fit and the distributor can stay in the car. It costs a bit more than the plain 1181, and some owners notice a slight delay when starting — the honest trade-off for the easier install. Same Delco 8-cylinder, 12-volt negative-ground fitment.",
+    "link": "https://www.amazon.com/dp/B000N2U5NW/?tag=fitzgeraldgarage-20",
+    "image": "https://www.jegs.com/images/mini_750/700/751/751-1181ls.jpg"
   }
 ]

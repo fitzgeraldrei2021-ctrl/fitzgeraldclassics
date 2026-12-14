@@ -89,7 +89,7 @@ It takes an afternoon. That is a cheap price for knowing the car will stop when 
 
 ## One More Thing for the Parts Hunters
 
-If this article sends you into the garage to look at your brakes — and I hope it does — and you find a tired original part that needs replacing rather than patching, take a look at the [Vintage Parts](/vintage-hard-to-find-parts) page. That is where my eBay listings and other hard-to-find original parts live in one place, and it is often the difference between getting the car back to right and settling for close enough. The C2 heater box and defroster assembly is still there at $495 or best offer, and the package just got bigger with the Vintage Air take-off parts from the '66.
+If this article sends you into the garage to look at your brakes — and I hope it does — and you find a tired original part that needs replacing rather than patching, take a look at the [Vintage Parts](/vintage-hard-to-find-parts) page. That is where my eBay listings and other hard-to-find original parts live in one place, and it is often the difference between getting the car back to right and settling for close enough.
 
 ## The Goal
 

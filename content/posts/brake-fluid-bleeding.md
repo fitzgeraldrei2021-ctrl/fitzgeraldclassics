@@ -14,6 +14,12 @@ Two weeks ago we walked the whole system in [what to inspect before you trust yo
 
 I will say the plain version first. On most classic cars I look at, the brake fluid is the oldest fluid in the car — older than the oil by years, sometimes older than the ownership. It does not leak, it does not smoke, and the pedal feels fine in the driveway, so nobody touches it. Meanwhile it is quietly doing damage the whole time. Here is what is actually going on inside those lines, and how to put it right.
 
+Before we get into the fluid, here is the job that put all of this fresh in my mind: the power brake conversion on my '66 Corvette. In this video I walk through every part going into it — the booster, lines, and brackets, and the rebuilt original dual-pot master cylinder. Big thanks to Mike Zamora at [ReNu-A-Vette](https://renu-a-vette.com) for rebuilding that master cylinder right. The install video is next, and the bleeding at the end of it is exactly what this post is about.
+
+<div style="position:relative;width:100%;aspect-ratio:16/9;background:#000;border:1px solid var(--c-gold);overflow:hidden"><iframe src="https://www.youtube-nocookie.com/embed/OyvOityEmIg" title="1966 Corvette Power Brake Conversion — Every Part Explained | Fitzgerald Classics" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe></div>
+
+[Watch on YouTube](https://youtu.be/OyvOityEmIg)
+
 ## Brake Fluid Goes Bad Sitting Still
 
 DOT 3, DOT 4, and DOT 5.1 brake fluid are glycol-based, and glycol pulls moisture out of the air. That is by design — the fluid absorbs water so it does not pool somewhere and boil or freeze — but the trade-off is that the fluid itself slowly becomes part water. A car that sits in a garage, never driven, still does this. The reservoir breathes with every temperature swing, and every swing brings a little more moisture in.

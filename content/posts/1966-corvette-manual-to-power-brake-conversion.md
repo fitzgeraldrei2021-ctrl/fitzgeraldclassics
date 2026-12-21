@@ -12,7 +12,9 @@ seoDescription: 'Step-by-step 1966 Corvette (C2) manual to power brake conversio
 
 Converting a 1966 Corvette from manual brakes to power brakes is a well-trodden job — until it is not. The instructions say to whack the two lower firewall studs and they will pop out. Mine were soaked in lubricant, hammered, and going nowhere. This guide is Part 2 of my conversion: the manual master cylinder comes out, the power brake booster goes in, and the plan changes in the middle. Part 1 covered [every part, what it cost, and who helped](https://youtu.be/OyvOityEmIg). We also sorted the theory in [manual brakes vs. power brakes](/post/manual-vs-power-brakes) and the fluid in [brake fluid and bleeding](/post/brake-fluid-bleeding).
 
-**Watch the install:** [1966 Corvette Manual to Power Brake Conversion — It Did Not Go to Plan, Part 2](https://youtu.be/hvxHNU608aY)
+**Watch the install — 1966 Corvette Manual to Power Brake Conversion, Part 2:**
+
+[https://www.youtube-nocookie.com/embed/hvxHNU608aY](https://www.youtube-nocookie.com/embed/hvxHNU608aY)
 
 ## Removing the Manual Master Cylinder
 

@@ -726,5 +726,75 @@
     "description": "The lobe-sensor version of the Ignitor I run on the '66. Instead of a magnet ring under the rotor, it reads the lobes of the point cam, so there's no ring to fit and the distributor can stay in the car. It costs a bit more than the plain 1181, and some owners notice a slight delay when starting — the honest trade-off for the easier install. Same Delco 8-cylinder, 12-volt negative-ground fitment.",
     "link": "https://www.amazon.com/dp/B000N2U5NW/?tag=fitzgeraldgarage-20",
     "image": "https://www.jegs.com/images/mini_750/700/751/751-1181ls.jpg"
+  },
+  {
+    "name": "Blue Sea Systems 5026 ST Blade Fuse Block, 12 Circuit with Negative Bus and Cover",
+    "category": "Electrical & Diagnostic",
+    "description": "Old cars grow accessories over the decades, and every one of them needs a fused circuit done right. This 12-circuit block takes standard ATO/ATC blade fuses, has an integrated negative bus so grounds land in one place, and comes with a cover. Rated 100 amps for the block and 30 amps per circuit. Fuses are sold separately, and it is a 12-volt-and-under part — not for a 6-volt car without checking first.",
+    "link": "https://www.amazon.com/dp/B001P6FTHC/?tag=fitzgeraldgarage-20",
+    "image": "https://i.ebayimg.com/images/g/13QAAOSwHUJmadsF/s-l1600.webp"
+  },
+  {
+    "name": "Lisle 75500 Combustion Leak Detector",
+    "category": "Mechanical Tools",
+    "description": "If you suspect a head gasket is letting combustion gas into the coolant, this is the plain test: draw air from the radiator neck through the blue fluid with the engine running, and it turns yellow if combustion gas is present. Honest limit — it only catches that one failure direction. A gasket leaking coolant into a cylinder without gas coming back will not show here. The fluid is a consumable; replacements are Lisle 75630.",
+    "link": "https://www.amazon.com/dp/B0007ZDRUI/?tag=fitzgeraldgarage-20",
+    "image": "https://images.truckid.com/lisle/items/75500.jpg"
+  },
+  {
+    "name": "Mityvac MV7201 Manual Fluid Evacuator Plus, 2.3 Gallon",
+    "category": "Mechanical Tools",
+    "description": "Pulls oil, coolant, or transmission fluid out through the dipstick tube or reservoir, then dispenses it back out with the same pump — no crawling under a car that sits low, and no drain pan to tip over. Holds 2.3 gallons. It is tall and not light when full, so plan where it lives in the shop before it arrives.",
+    "link": "https://www.amazon.com/dp/B0002SR7TC/?tag=fitzgeraldgarage-20",
+    "image": "https://m.media-amazon.com/images/I/712WXPv64cL._AC_SL1500_.jpg"
+  },
+  {
+    "name": "VIAIR 88P Portable Compressor Kit, 12V (00088)",
+    "category": "Garage Essentials",
+    "description": "A roadside compressor that actually moves air: 120 PSI, rated for tires up to 33 inches, with a 16-foot hose. It clips straight to the battery with alligator clamps — it draws 20 amps, so it is not a cigarette-lighter unit, and that is exactly why it works. Duty cycle is about 25 minutes at 30 PSI. It tops off tires; it does not run air tools.",
+    "link": "https://www.amazon.com/dp/B005ASY23I/?tag=fitzgeraldgarage-20",
+    "image": "https://www.xtremediesel.com/mm5/graphics/00000001/62/00088_PVA.jpg"
+  },
+  {
+    "name": "MTM Hydro PF22 Foam Cannon with Wide Mouth Bottle (14.7022)",
+    "category": "Detailing & Preservation",
+    "description": "Foam first, then wash — letting soap dwell and lift grit off the paint is kinder to old finishes than going straight in with a mitt. The PF22 has a brass body, a 32-ounce wide-mouth bottle that is easy to fill, and adjustable fan and soap mix. It needs a pressure washer (1,100–5,000 PSI), and some residential washers need MTM's low-profile plug to connect.",
+    "link": "https://www.amazon.com/dp/B083QTGTBM/?tag=fitzgeraldgarage-20",
+    "image": "https://cdn11.bigcommerce.com/s-ndtdat03b2/content/files/standing-foam-cannon-act-1.jpg"
+  },
+  {
+    "name": "3M 6502QL Rugged Comfort Quick Latch Half Facepiece Respirator, Medium",
+    "category": "Body & Paint",
+    "description": "Sanding, grinding, and spraying are where a restoration quietly hurts you. This silicone half-facepiece seals better and wears easier than a paper mask, and the quick-latch lets it drop down around your neck between passes. It is the bare facepiece — filters and cartridges for your job are separate — and a beard will break the seal no matter what the box says.",
+    "link": "https://www.amazon.com/dp/B00IF7RBS4/?tag=fitzgeraldgarage-20",
+    "image": "https://assets.hoffmann-group.com/a/7/8/c/a78c960f-5eae-401b-a754-9aba081b70bd/jpg_1200_1131130_3m-reusable-half-face-mask-6502ql-medium-grpa.jpg"
+  },
+  {
+    "name": "Lisle 33260 Double Flaring Tool Kit, 3/16 and 1/4 Inch",
+    "category": "Mechanical Tools",
+    "description": "Brake and fuel lines on a classic are 3/16 or 1/4 inch, and this low-profile kit makes single and double flares on the car, in the tight spots where a bench flaring bar will not fit. Dies, depth plug, and deburring tool are in the case. Lisle states it plainly: not for stainless tubing.",
+    "link": "https://www.amazon.com/dp/B082P2483D/?tag=fitzgeraldgarage-20",
+    "image": "https://www.xtremediesel.com/mm5/graphics/00000001/33260_Lisle_1.jpg"
+  },
+  {
+    "name": "Lincoln 1134 Heavy-Duty Pistol Grip Grease Gun",
+    "category": "Mechanical Tools",
+    "description": "Old chassis have grease fittings everywhere, and most of them have been ignored for years. A pistol-grip gun lets you pump with one hand and hold the coupler on the fitting with the other, which is the whole battle. 7,500 PSI, takes a standard 14.5-ounce cartridge or bulk grease, and comes with both a whip hose and a rigid extension.",
+    "link": "https://www.amazon.com/dp/B0002NYDZ8/?tag=fitzgeraldgarage-20",
+    "image": "https://images.toolsid.com/lincoln/items/1134.jpg"
+  },
+  {
+    "name": "Wagner Spraytech FURNO 500 Heat Gun (0503063)",
+    "category": "Body & Paint",
+    "description": "For softening undercoating, shrinking heat-shrink, freeing a seized fitting, or easing trim adhesive loose. Twelve settings from 150 to 1,200 degrees with an LED readout, two fan speeds, and a cool-down cycle. Wagner rates it for home use, and the top settings will blister paint and melt trim fast — start low and keep it moving.",
+    "link": "https://www.amazon.com/dp/B01MED5TK1/?tag=fitzgeraldgarage-20",
+    "image": "https://cdn.menardc.com/main/items/media/WAGNE001/360ProductXLarge/5618836_Furno_500_360_Spin_01.jpg"
+  },
+  {
+    "name": "RhinoGear 11909ABMI RhinoRamps Vehicle Ramps, Pair",
+    "category": "Garage Essentials",
+    "description": "For oil changes and under-car inspection on a car that sits low, ramps beat jacking one corner at a time. This pair is rated 12,000 pounds gross vehicle weight — that is the whole vehicle, not per ramp — with a 17-degree incline and about 6.5 inches of lift, and they stack for storage. Use them on flat, hard ground with the wheels chocked, inspect the plastic for cracks, and never treat ramps as a substitute for stands when a wheel comes off.",
+    "link": "https://www.amazon.com/dp/B0117EETEK/?tag=fitzgeraldgarage-20",
+    "image": "https://m.media-amazon.com/images/I/71kZjYrioqL.jpg"
   }
 ]

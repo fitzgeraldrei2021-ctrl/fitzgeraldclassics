@@ -52,7 +52,7 @@ The bleeding gear I will use in Part 3 — pressure bleeder, DOT 4 fluid, gloves
 
 ## Join the Garage Letter
 
-The Garage Letter is my one email a week — new guides, parts that just landed, and what broke and what fixed it, including Part 3 the week it lands. [Join the Garage Letter](https://buttondown.com/fitzgeraldclassics) if you would like to ride along. Ten percent of our net proceeds go to Tunnel to Towers.
+The Garage Letter is my one email a week — new guides, parts that just landed, and what broke and what fixed it, including Part 3 the week it lands. [Join the Garage Letter](https://buttondown.com/fitzgeraldclassics) if you would like to ride along. A portion of our proceeds goes to Tunnel to Towers.
 
 ## About the Author
 

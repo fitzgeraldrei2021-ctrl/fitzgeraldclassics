@@ -39,7 +39,7 @@ export const siteConfig = {
 
   // "{year}" is replaced with the current year.
   copyright:
-    "© {year} Fitzgerald Classics. Veteran Owned. 10% of merchandise and eBay profits support Tunnel to Towers Foundation. As an Amazon Associate, Fitzgerald Classics earns from qualifying purchases.",
+    "© {year} Fitzgerald Classics. Veteran Owned. A portion of our proceeds goes to Tunnel to Towers. As an Amazon Associate, Fitzgerald Classics earns from qualifying purchases.",
 
   affiliates: {
     amazonTag: "fitzgeraldcla-20",

@@ -124,6 +124,17 @@ export async function POST(request: Request) {
             },
           ],
           maxOutputTokens: askFitz.maxAnswerTokens,
+          // Gemini 2.5 Flash "thinks" before answering, and those thinking
+          // tokens count against maxOutputTokens — with the answer cap at a
+          // few hundred tokens the thinking ate nearly all of it and replies
+          // stopped mid-sentence after ~15 words (seen live Dec 25, 2026).
+          // A garage chat answer needs no deep reasoning, so turn thinking
+          // off both ways the gateway understands: the provider-agnostic
+          // reasoning level and Google's own thinking budget.
+          reasoning: "none",
+          providerOptions: {
+            google: { thinkingConfig: { thinkingBudget: 0 } },
+          },
           temperature: 0.6,
           maxRetries: 1,
           abortSignal: request.signal,

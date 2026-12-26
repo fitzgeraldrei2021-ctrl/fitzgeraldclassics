@@ -4,8 +4,8 @@ date: '2026-12-25'
 author: Dan Fitzgerald
 categories: [Engines & Mechanical, Garage & Safety]
 excerpt: 'Modern ethanol fuel is hard on old rubber, old tanks, and cars that sit. Here is how to walk a classic fuel system from tank to carburetor — hoses, pump, filters, and all — and sort it in the right order.'
-coverImage: /images/blog/classic-car-fuel-systems.jpg
-coverAlt: Classic American car with the hood open in a warm home garage, carbureted V8 with a clear inline fuel filter, new fuel hose and a wrench resting on the fender.
+coverImage: /images/blog/classic-car-fuel-systems-v2.svg
+coverAlt: Dan Fitzgerald's 1966 Corvette engine bay with its chrome air cleaner over the carbureted 327 V8.
 seoTitle: 'Classic Car Fuel System Problems: Ethanol, Hoses, Tank, Pump & Filter | Fitzgerald Classics'
 seoDescription: 'Why ethanol fuel causes classic car fuel problems, and how to fix them: ethanol-rated fuel hose, rusty gas tanks, weak mechanical fuel pumps, clogged filters, vapor lock, and fuel stabilizer for storage.'
 ---
